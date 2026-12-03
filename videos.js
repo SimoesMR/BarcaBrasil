@@ -8,6 +8,12 @@
    Para mudar um vídeo de bloco, basta trocar a última palavra da linha.
    A ordem das linhas é a ordem em que os vídeos aparecem. */
 window.BARCA_VIDEOS = [
+  ["2LVdzxfk0Q4", "Turrini - Alphaville", "0:45", "h", "horizontal"],
+  ["h8YGa-Rx8os", "Turrini Imóveis", "0:58", "h", "horizontal"],
+  ["w4FtEtuumnQ", "Jaguary Imóveis - Institucional", "2:41", "h", "institucional"],
+  ["RoENqCSVZp8", "Leando Pinheiro - Villa de León", "1:06", "h", "horizontal"],
+  ["bOXLRyXL-3g", "Leandro Pinheiro - Villa Dumont", "2:23", "h", "horizontal"],
+  ["Gtuf2eKOIPk", "Leandro Pinheiro - Lago Sul", "2:50", "h", "horizontal"],
   ["F4Amt4dnQi0", "Institucional Residem", "3:51", "h", "institucional"],
   ["-m5Ggk13RrU", "Mansano - Lago Sul 9 milhões", "0:36", "h", "horizontal"],
   ["ITEfl4BCnOE", "Livtá - Sênior Living", "2:23", "h", "horizontal"],
@@ -22,6 +28,16 @@ window.BARCA_VIDEOS = [
   ["orOxJg-H7o8", "Livtá Institucional", "1:28", "h", "institucional"],
   ["XYqWMX8bCa4", "Institucional Gecon", "", "h", "institucional"],
 
+  ["R9SIPno7TH4", "Leroy Merlin Bauru", "", "v", "vertical"],
+  ["7FhVuVpmsVw", "o Boticário", "", "v", "vertical"],
+  ["EvXs5FUYgco", "Aero imóveis", "", "v", "vertical"],
+  ["5vnz9wf9Ssk", "Paradise Drinks", "", "v", "vertical"],
+  ["uRv7xTejGt4", "Sweet Emma - Pao de mel", "", "v", "vertical"],
+  ["m2sISPqegjA", "JVR engenharia", "", "v", "vertical"],
+  ["66KrNRyvy4g", "Turrini - Paineiras", "", "v", "vertical"],
+  ["WolPFcTL120", "Raizan - Livin", "", "v", "vertical"],
+  ["vgOQUqgJ7zs", "Raizan - Novo Empreendimento", "", "v", "vertical"],
+  ["kvROpTO6Lkg", "Raizan Quebra Cabeça", "", "v", "vertical"],
   ["oEOlKLmJZ8Q", "Conecta Brokers  Jardim Santa Maria", "", "v", "vertical"],
   ["Y5UlilMJJFk", "Residem casa Jd. Europa", "", "v", "vertical"],
   ["mKoVbNcGW9o", "Casa Shangrilá", "", "v", "vertical"],
